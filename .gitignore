@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+
+# Model artifacts / outputs
+models/
+artifacts/
+outputs/
+checkpoints/
+
+# Datasets (local only)
+code_imdb/dataset/
+
+# Weights & Biases
+wandb/
+wandb.env
+.env
+
+# OS
+.DS_Store
